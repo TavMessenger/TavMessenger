@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**TavMessenger/TavMessenger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Tav Messenger
 
-Here are some ideas to get you started:
+### Private by design. Connected by choice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Independent cryptographic identity-based communication.
+
+[Official website](https://tavmessenger.net) · [Open Tav Messenger](https://app.tavmessenger.net)
+
+</div>
+
+## A different way to connect
+
+Tav Messenger is a communication platform built around cryptographic identities rather than mandatory phone numbers or email addresses.
+
+- Tav ID addressing
+- Encrypted messaging and digital signatures
+- Direct and group conversations
+- Voice and video calling
+- Cross-device communication
+
+## Technology
+
+Tav's browser cryptographic engine uses Ed25519 signatures, X25519 key agreement, HKDF-SHA-256 and AES-256-GCM message encryption.
+
+## Developer resources
+
+Public technical documentation and developer resources are planned. The application source is maintained privately.
+
+## Get started
+
+Visit [tavmessenger.net](https://tavmessenger.net) to learn more, or open [app.tavmessenger.net](https://app.tavmessenger.net) to use Tav Messenger.
+
+---
+
+Official Tav Messenger GitHub profile.
