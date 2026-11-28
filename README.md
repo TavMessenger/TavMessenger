@@ -26,7 +26,7 @@ Tav's browser cryptographic engine uses Ed25519 signatures, X25519 key agreement
 
 ## Developer resources
 
-Public technical documentation and developer resources are planned. The application source is maintained privately.
+Explore the [official Tav Protocol documentation](https://github.com/TavMessenger/tav-protocol) for identity, encryption and network architecture. Additional developer resources are planned. The application source is maintained privately.
 
 ## Get started
 
