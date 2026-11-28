@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="https://tavmessenger.net/assets/logo.svg" alt="Tav Messenger official logo" width="120" />
+</div>
+
+<div align="center">
 
 # Tav Messenger
 
