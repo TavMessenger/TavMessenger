@@ -39,3 +39,7 @@ Visit [tavmessenger.net](https://tavmessenger.net) to learn more, or open [app.t
 ---
 
 Official Tav Messenger GitHub profile.
+
+## Official releases
+
+Visit the [Tav Messenger Release Center](https://github.com/TavMessenger/tav-releases) for version history, installation guidance and approved download information.
